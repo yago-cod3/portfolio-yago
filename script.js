@@ -5,24 +5,25 @@
 
   /* ================================================================================================================================================================== */
   function initTheme() {
+    var ICONS = {
+      moon:
+        '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>',
+      sun:
+        '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>',
+    };
+
     var THEMES = [
-      { id: "neon", name: "Neon", c: ["#38e1ff", "#8a7bff"] },
-      { id: "aurora", name: "Aurora", c: ["#34e3a4", "#4aa3ff"] },
-      { id: "ember", name: "Ember", c: ["#ff9f5a", "#ff5d8f"] },
-      { id: "frost", name: "Frost", c: ["#0a7ea4", "#6552e8"] },
+      { id: "neon", name: "Escuro", icon: ICONS.moon },
+      { id: "frost", name: "Claro", icon: ICONS.sun },
     ];
     var KEY = "yc4-theme";
     var btn = document.getElementById("theme-btn");
     var menu = document.getElementById("theme-menu");
     var label = btn.querySelector(".name");
-    var dot = btn.querySelector(".sw");
+    var iconWrap = btn.querySelector(".theme-icon");
     var items = [],
       cur = 0;
 
-    function paint(el, t) {
-      el.style.setProperty("--s1", t.c[0]);
-      el.style.setProperty("--s2", t.c[1]);
-    }
     function toggle(open) {
       menu.classList.toggle("open", open);
       btn.setAttribute("aria-expanded", open);
@@ -33,10 +34,10 @@
       var t = THEMES[i];
       root.dataset.theme = t.id;
       label.textContent = t.name;
-      paint(dot, t);
+      iconWrap.innerHTML = t.icon;
       if (save) {
         btn.classList.remove("pop");
-        void btn.offsetWidth; // reinicia a animação
+        void btn.offsetWidth;
         btn.classList.add("pop");
       }
       items.forEach(function (b, k) {
@@ -55,8 +56,8 @@
       var b = document.createElement("button");
       b.type = "button";
       b.setAttribute("role", "menuitemradio");
-      b.innerHTML = '<span class="sw"></span>' + t.name;
-      paint(b.firstChild, t);
+      b.innerHTML =
+        '<span class="theme-icon" aria-hidden="true">' + t.icon + "</span>" + t.name;
       b.onclick = function () {
         apply(i, true);
         toggle(false);
@@ -80,7 +81,7 @@
       if (t.id === saved) start = i;
     });
     if (start < 0)
-      start = matchMedia("(prefers-color-scheme: light)").matches ? 3 : 0;
+      start = matchMedia("(prefers-color-scheme: light)").matches ? 1 : 0;
     apply(start, false);
 
     btn.onclick = function (e) {
@@ -109,18 +110,18 @@
       ctx = cv.getContext("2d");
     var techs = [
       "React",
+      "Next.js",
       "Node.js",
       "JavaScript",
       "TypeScript",
-      "HTML",
-      "CSS",
-      "Git",
-      "GitHub",
+      "Python",
+      "Rust",
+      "Go",
       "React Native",
-      "Redux",
-      "Java",
+      "Git",
+      "Docker",
       "Linux",
-      "UX/UI",
+      "Mikrotik",
     ];
     var col = { fg: "#e8eefc", a1: "#38e1ff", a2: "#8a7bff" };
     var W,
@@ -251,22 +252,31 @@
     var TECHS = [
       ["Linux", "linux"],
       ["Debian", "debian"],
+      ["Ubuntu", "ubuntu"],
       ["Windows", "windows8"],
+      ["Apple", "apple"],
       ["HTML", "html5"],
       ["CSS", "css3"],
       ["JavaScript", "javascript"],
-      ["Git", "git"],
-      ["GitHub", "github"],
       ["TypeScript", "typescript"],
       ["React", "react"],
       ["Next.js", "nextjs"],
+      ["Redux", "redux"],
       ["Tailwind", "tailwindcss"],
+      ["Bootstrap", "bootstrap"],
+      ["Sass", "sass"],
       ["Node.js", "nodejs"],
       ["Express", "express"],
-      ["Python", "python"],
-      ["Rust", "rust"],
-      ["Java", "java"],
+      ["PostgreSQL", "postgresql"],
+      ["MongoDB", "mongodb"],
       ["MySQL", "mysql"],
+      ["SQLite", "sqlite"],
+      ["Python", "python"],
+      ["Java", "java"],
+      ["Rust", "rust"],
+      ["Go", "go"],
+      ["Git", "git"],
+      ["GitHub", "github"],
       ["Docker", "docker"],
     ];
     function tiles(dup) {
@@ -300,11 +310,10 @@
   /* ================================================================================================================================================================== */
   function initMotion() {
     var REVEAL =
-      ".glass:not(.term), .job, section h2, .lead, .cert-item, .project-card";
+      ".glass:not(.term), .job, section h2, .lead, .cert-item, .project-card, .pillar-item";
     var meters = [].slice.call(document.querySelectorAll(".meter"));
     var items = [].slice.call(document.querySelectorAll(REVEAL));
 
-    // brilho que segue o cursor
     var bg = document.querySelector(".bg"),
       raf = 0,
       x = 0,
@@ -331,7 +340,6 @@
       return;
     }
 
-    // reveal (a classe sai depois para não brigar com o :hover dos cards)
     var io = new IntersectionObserver(
       function (es) {
         es.forEach(function (e) {
@@ -362,7 +370,6 @@
       io.observe(el);
     });
 
-    // scroll-spy do menu (pausa durante o scroll por clique)
     var links = [].slice.call(document.querySelectorAll(".nav ul a"));
     var lock = false,
       lockTimer;
@@ -399,10 +406,10 @@
   /* ================================================================================================================================================================== */
   function initTerminal() {
     var LINES = [
-      ["whoami", "Yago Cayo, desenvolvedor de software"],
-      ["cat stack.txt", "React · React Native · Node.js · TypeScript"],
-      ["git log --oneline -1", "De suporte e infraestrutura para o código"],
-      ["status", "cursando ADS e pós em Engenharia de Software"],
+      ["whoami", "Yago Cayo — Software Engineer & Suporte de TI (5+ anos)"],
+      ["cat stack.txt", "React · Next.js · React Native · Node.js · TS · Python · Rust · Go"],
+      ["cat infra.txt", "Helpdesk N1/N2 · Redes · Mikrotik · Linux · SAP B1 · GLPI · Comerzzia"],
+      ["status", "ADS + Pós em Engenharia de Software · Pajuçara, Maracanaú / Fortaleza – CE"],
     ];
     var out = document.getElementById("out");
     function esc(s) {
@@ -425,7 +432,6 @@
       return;
     }
 
-    // título letra a letra
     var n = 0;
     document.querySelectorAll(".hero h1 > span").forEach(function (s) {
       var t = s.dataset.t;
@@ -439,7 +445,6 @@
       });
     });
 
-    // digitação dos comandos
     var html = "",
       li = 0,
       cursor = '<span class="cur"></span>';

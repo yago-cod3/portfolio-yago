@@ -6,10 +6,10 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>Yago Cayo — Software Engineer</title>
+    <title>Yago Cayo — Software Engineer &amp; Suporte de TI</title>
     <meta
       name="description"
-      content="Portfólio de Yago Cayo: desenvolvedor fullstack e mobile vindo de suporte e infraestrutura de TI."
+      content="Portfólio de Yago Cayo: desenvolvedor fullstack e mobile com 5+ anos de experiência em suporte técnico, redes, infraestrutura e sistemas corporativos."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,7 +21,9 @@
     <script>
       try {
         var t = localStorage.getItem("yc4-theme");
-        if (t) document.documentElement.dataset.theme = t;
+        if (t === "neon" || t === "frost") {
+          document.documentElement.dataset.theme = t;
+        }
       } catch (e) {}
     </script>
   </head>
@@ -50,8 +52,9 @@
             aria-controls="theme-menu"
             title="Trocar tema (T)"
           >
-            <span class="sw"></span><span class="name">Neon</span
-            ><span class="chev"></span>
+            <span class="theme-icon" aria-hidden="true"></span>
+            <span class="name">Escuro</span>
+            <span class="chev"></span>
           </button>
           <ul
             class="theme-menu"
@@ -100,27 +103,30 @@
       <section id="sobre">
         <div class="wrap">
           <h2><a href="#sobre">Sobre</a></h2>
-          <p class="lead">Desenvolvedor</p>
+          <p class="lead">
+            Desenvolvedor Full-Stack &amp; Mobile com base sólida em Suporte, Redes e Infraestrutura de TI.
+          </p>
           <div class="about">
             <div>
               <p>
                 Olá! Me chamo Yago, sou formado em Análise e Desenvolvimento de
-                Sistemas e atualmente busco uma transição de carreira,
-                complementando minha formação com uma pós-graduação em
-                Engenharia de Software.
+                Sistemas e complemento minha formação com pós-graduação em
+                Engenharia de Software, unindo o desenvolvimento de software à
+                prática em infraestrutura e operações.
               </p>
               <p>
-                Profissional de TI com 5 anos de experiência em infraestrutura,
-                telecomunicações e sistemas corporativos. Minha sólida bagagem
-                em suporte e ambientes críticos me moldou com alta resiliência
-                sob pressão, rigor analítico e foco implacável na resolução de
-                problemas. Hoje, direciono essa maturidade técnica para o
-                desenvolvimento de software (Full-Stack &amp; Mobile). Aliando
-                minha vivência prática em infraestrutura à especialização em
-                Engenharia de Software, desenvolvo aplicações web e mobile
-                modernas utilizando HTML, CSS, JavaScript, TypeScript, React,
-                React Native, Node.js, Rust, Python, C e C++, entregando
-                soluções robustas, escaláveis e centradas no usuário.
+                Profissional de TI com mais de 5 anos de experiência em
+                atendimento helpdesk (N1 e N2), manutenção preventiva e
+                corretiva de hardware, monitoramento de redes, telecomunicações e
+                suporte a sistemas corporativos em ambientes multi-loja. Essa
+                vivência sob demanda me deu rigor analítico, disciplina,
+                comunicação clara e foco na resolução objetiva de problemas.
+              </p>
+              <p>
+                No desenvolvimento de software, atuo com aplicações web e mobile
+                utilizando HTML, CSS, JavaScript, TypeScript, React, Next.js,
+                React Native, Node.js, Python, Java, Rust e Go, além de bancos de
+                dados e ferramentas como Git, GitHub e Docker.
               </p>
             </div>
             <ul class="facts glass">
@@ -131,18 +137,19 @@
                 >
               </li>
               <li>
-                <span>Pós</span><b>Engenharia de Software<br />Uninassau</b>
+                <span>Pós-graduação</span
+                ><b>Engenharia de Software<br />Uninassau (cursando)</b>
               </li>
               <li>
                 <span>Sempre estudando</span
                 ><b
                   >Desenvolvimento Fullstack<br />Onebitcode · Origamid ·
-                  Udemy</b
+                  Harvard CS50 · Udemy · Curso em Vídeo</b
                 >
               </li>
               <li>
-                <span>Sistemas operacionais</span
-                ><b>Linux/Debian, Windows e MacOS</b>
+                <span>Sistemas e Redes</span
+                ><b>Linux (Debian, Ubuntu), Windows, macOS</b>
               </li>
             </ul>
           </div>
@@ -153,7 +160,7 @@
         <div class="wrap">
           <h2><a href="#stack">Stack</a></h2>
           <p class="lead">
-            As tecnologias que uso e estudo nos projetos pessoais.
+            Tecnologias de desenvolvimento, infraestrutura, redes e sistemas corporativos que utilizo e estudo.
           </p>
           <div
             class="carousel"
@@ -161,90 +168,389 @@
             aria-label="Tecnologias que uso"
           ></div>
 
+          <div class="glass stack-pillars">
+            <h3><span class="cert-dot"></span>Áreas de Atuação &amp; Competências</h3>
+            <div class="pillars-grid">
+              <div class="pillar-item">
+                <span class="tag">DESENVOLVIMENTO</span>
+                <h4>Web, Mobile, Back-end &amp; Dados</h4>
+                <p>
+                  Lógica e algoritmos, HTML5, CSS3, JavaScript (ES6+), TypeScript,
+                  React, Next.js, Redux, React Native, Android, Node.js, Express,
+                  Python, Java, Rust, Go, PostgreSQL, MongoDB, MySQL, SQLite,
+                  Prisma ORM, APIs REST e UX/UI Design.
+                </p>
+              </div>
+              <div class="pillar-item">
+                <span class="tag">SUPORTE &amp; REDES</span>
+                <h4>Helpdesk N1/N2, Telecom &amp; Hardware</h4>
+                <p>
+                  Atendimento helpdesk remoto e presencial, manutenção preventiva
+                  e corretiva de hardware, implantação de sistemas em lojas e
+                  configuração de roteadores, Mikrotik, ONU, ONT, Huawei,
+                  Intelbras, Vsolution e Fiberhome.
+                </p>
+              </div>
+              <div class="pillar-item">
+                <span class="tag">SISTEMAS &amp; AMBIENTES</span>
+                <h4>ERP, Gestão, SOs &amp; Ferramentas</h4>
+                <p>
+                  Vivência com Comerzzia, PDVOne, SAP B1, GLPI, MK Solutions e
+                  ANM2000; ambientes Linux (Debian, Ubuntu), Windows e macOS;
+                  versionamento com Git/GitHub, Docker, trabalho em equipe,
+                  proatividade e CNH AD.
+                </p>
+              </div>
+            </div>
+          </div>
+
           <div class="glass certificates-card">
-            <h3><span class="cert-dot"></span>Certificados</h3>
+            <h3><span class="cert-dot"></span>Cursos e Certificados</h3>
             <div class="cert-grid">
               <div class="cert-item">
-                <span class="tag">ONEBITCODE</span
-                ><span class="tag">cursando</span>
+                <span class="tag">ONEBITCODE</span><span class="tag">cursando</span>
                 <h4>Formação Full Stack JavaScript</h4>
-                <p>
-                  HTML, CSS, JavaScript, TypeScript, Git, GitHub, Bootstrap,
-                  Sass, React, Next.js, Node.js, PostgreSQL, MongoDB, Prisma
-                  ORM, Agentes de IA, Desenvolvimento com Claude
-                </p>
+                <p>HTML, CSS, JavaScript, TypeScript, Git, GitHub, Bootstrap, Sass, React, Next.js, Node.js, PostgreSQL, MongoDB, Prisma ORM, Agentes de IA e Desenvolvimento com Claude.</p>
                 <a
                   class="btn line cert-btn"
-                  href="#"
+                  href="https://clube.onebitcode.com/pt-br/club/onebitcode/products/456213"
                   target="_blank"
                   rel="noopener"
-                  >Ver Certificado</a
+                  >Acessar Curso</a
                 >
               </div>
               <div class="cert-item">
-                <span class="tag">ORIGAMID</span>
+                <span class="tag">ORIGAMID</span><span class="tag">cursando</span>
                 <h4>Front End + Back End + UI Design</h4>
-                <p>
-                  UI Design, HTML, CSS, JavaScript, TypeScript, React, Next.js,
-                  Node.js, Tailwind, SQLite
-                </p>
+                <p>UI Design, HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind e SQLite.</p>
                 <a
                   class="btn line cert-btn"
-                  href="#"
+                  href="https://www.origamid.com/curso/"
                   target="_blank"
                   rel="noopener"
-                  >Ver Certificado</a
+                  >Acessar Curso</a
                 >
               </div>
               <div class="cert-item">
-                <span class="tag">UDEMY</span>
-                <h4>JavaScript Funcional e Reativo — PENSE como um Dev.js</h4>
-                <p>Conceitos avançados de JS.</p>
+                <span class="tag">HARVARD CS50</span><span class="tag">cursando</span>
+                <h4>CS50's Introduction to Computer Science</h4>
+                <p>Fundamentos de ciência da computação, algoritmos, estruturas de dados, memória, C, Python e desenvolvimento web.</p>
                 <a
                   class="btn line cert-btn"
-                  href="#"
+                  href="https://pll.harvard.edu/course/cs50-introduction-computer-science"
                   target="_blank"
                   rel="noopener"
-                  >Ver Certificado</a
+                  >Acessar Curso</a
                 >
               </div>
               <div class="cert-item">
-                <span class="tag">UDEMY</span>
-                <h4>
-                  Algoritmos e Lógica de Programação do Absoluto ZERO! Completo
-                  com JavaScript
-                </h4>
-                <p>Algoritmos e lógica de programação.</p>
+                <span class="tag">HARVARD CS50</span><span class="tag">cursando</span>
+                <h4>CS50's Introduction to Artificial Intelligence with Python</h4>
+                <p>Busca, conhecimento, incerteza, otimização, aprendizado de máquina, redes neurais e PLN com Python.</p>
                 <a
                   class="btn line cert-btn"
-                  href="#"
+                  href="https://pll.harvard.edu/course/cs50s-introduction-artificial-intelligence-python"
                   target="_blank"
                   rel="noopener"
-                  >Ver Certificado</a
+                  >Acessar Curso</a
                 >
               </div>
               <div class="cert-item">
-                <span class="tag">UDEMY</span>
-                <h4>curso</h4>
-                <p>descricao</p>
+                <span class="tag">HARVARD CS50</span><span class="tag">cursando</span>
+                <h4>CS50's Web Programming with Python and JavaScript</h4>
+                <p>Design, escalabilidade e segurança em aplicações web com Django, SQL, APIs, JavaScript e interfaces reativas.</p>
                 <a
                   class="btn line cert-btn"
-                  href="#"
+                  href="https://pll.harvard.edu/course/cs50s-web-programming-python-and-javascript"
                   target="_blank"
                   rel="noopener"
-                  >Ver Certificado</a
+                  >Acessar Curso</a
                 >
               </div>
               <div class="cert-item">
-                <span class="tag">UDEMY</span>
-                <h4>curso</h4>
-                <p>descricao</p>
+                <span class="tag">HARVARD CS50</span><span class="tag">cursando</span>
+                <h4>CS50's Introduction with Programming in Python</h4>
+                <p>Fundamentos de programação em Python, funções, exceções, testes unitários, arquivos, expressões regulares e POO.</p>
                 <a
                   class="btn line cert-btn"
-                  href="#"
+                  href="https://pll.harvard.edu/course/cs50s-introduction-programming-python"
                   target="_blank"
                   rel="noopener"
-                  >Ver Certificado</a
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Python 3 do Zero ao Avançado</h4>
+                <p>Programação procedural, POO, módulos, bancos de dados, Django e aplicações práticas em Python 3.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/python-3-do-zero-ao-avancado/learn/lecture/34637252#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Programação do Absoluto Zero</h4>
+                <p>Lógica de programação, pensamento computacional e primeiros passos no desenvolvimento de software.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/aprenda-programacao-do-absoluto-zero-o-seu-primeiro-curso/learn/lecture/22402744?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY / COD3R</span><span class="tag">cursando</span>
+                <h4>JavaScript Funcional e Reativo — Pense como um Dev.js</h4>
+                <p>Imutabilidade, funções puras, composição, reatividade e padrões funcionais em JavaScript.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/javascript-funcional/learn/lecture/20276946?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Git e GitHub do Básico ao Avançado</h4>
+                <p>Versionamento, branches, merge, rebase, Gists, GitHub Pages e fluxos colaborativos.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/git-e-github-do-basico-ao-avancado-c-gist-e-github-pages/learn/lecture/21922906?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>React + Redux</h4>
+                <p>Gerenciamento de estado global, hooks, componentes e arquitetura de aplicações com React e Redux.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/react-redux-pt/learn/lecture/26919632?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>JavaScript Moderno do Básico ao Avançado</h4>
+                <p>ES6+, assincronismo, promises, async/await, DOM, orientação a objetos e projetos práticos.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-de-javascript-moderno-do-basico-ao-avancado/learn/lecture/16331758?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>React.js e Next.js Completo do Básico ao Avançado</h4>
+                <p>Componentes, rotas, renderização server/client, APIs e aplicações web completas com React e Next.js.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-de-reactjs-nextjs-completo-do-basico-ao-avancado/learn/lecture/49994845?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Next.js e React</h4>
+                <p>Roteamento, SSR/SSG, integração de dados e construção de aplicações modernas com Next.js e React.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/nextjs-e-react/learn/lecture/27520804?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Curso de React.js</h4>
+                <p>Fundamentos de React, estado, propriedades, ciclo de vida e construção de interfaces.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-reactjs/learn/lecture/14774288?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Linux Completo — Servidores</h4>
+                <p>Administração de servidores Linux, serviços de rede, segurança, permissões e automação.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/linux-completo-servidores/learn/lecture/21527762?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Curso Completo de Linux</h4>
+                <p>Sistema de arquivos, usuários, permissões, processos, rede e administração em ambiente Linux.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-completo-linux/learn/lecture/20965852?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Java — Lógica de Programação</h4>
+                <p>Estruturas sequenciais, condicionais, repetição, vetores e matrizes aplicados com Java.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/java-curso-logica-de-programacao/learn/lecture/11646838?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Java Completo</h4>
+                <p>Sintaxe, orientação a objetos, coleções, exceções e fundamentos da plataforma Java.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/java-curso-completo/learn/lecture/53745893?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Programação Rust Completo do Zero ao Pleno</h4>
+                <p>Ownership, borrowing, lifetimes, enums, pattern matching, concorrência e sistemas em Rust.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-programacao-rust-completo-do-zero-ao-pleno/learn/lecture/26424294?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Terminal de Comandos Linux</h4>
+                <p>Shell, navegação, manipulação de texto, pipes, redirecionamento e scripts no terminal Linux.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/terminal-de-comandos-linux/learn/lecture/12868226?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Aprenda Golang do Zero</h4>
+                <p>Sintaxe, goroutines, channels, APIs e desenvolvimento de aplicação completa em Go.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/aprenda-golang-do-zero-desenvolva-uma-aplicacao-completa/learn/lecture/22206096?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Curso Web Moderno</h4>
+                <p>HTML5, CSS3, JavaScript, Node.js, bancos de dados e desenvolvimento web fullstack.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-web/learn/lecture/24075316?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Curso de React Native</h4>
+                <p>Desenvolvimento de aplicativos mobile multiplataforma com React Native e JavaScript.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/crusoreactnative/learn/lecture/22295616?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>React Native do Zero ao Avançado</h4>
+                <p>Navegação, componentes nativos, consumo de APIs e publicação de apps mobile com React Native.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/curso-react-native/learn/lecture/11100534?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Formação Node.js</h4>
+                <p>Servidor HTTP, APIs REST, Express, bancos de dados e arquitetura back-end com Node.js.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/formacao-nodejs/learn/lecture/16319040?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Desenvolvimento Android Completo</h4>
+                <p>Criação de aplicativos Android, interfaces, atividades, dados e recursos do sistema.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/desenvolvimento-android-completo/learn/lecture/33967352?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">UDEMY</span><span class="tag">cursando</span>
+                <h4>Debian Server — Administração de Servidores Linux</h4>
+                <p>Instalação, configuração de serviços, pacotes APT, rede e administração de servidores Debian.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="https://www.udemy.com/course/debian-server-administracao-de-servidores-linux/learn/lecture/8020594?start=0#overview"
+                  target="_blank"
+                  rel="noopener"
+                  >Acessar Curso</a
+                >
+              </div>
+              <div class="cert-item">
+                <span class="tag">CURSO EM VIDEO</span><span class="tag">completo</span>
+                <h4>Algoritmos, HTML, CSS, JavaScript, Git e GitHub</h4>
+                <p>Fundamentos de lógica, algoritmos, desenvolvimento web inicial e versionamento com Git e GitHub.</p>
+                <a
+                  class="btn line cert-btn"
+                  href="#stack"
+                  >Ver na Stack</a
                 >
               </div>
             </div>
@@ -255,7 +561,9 @@
       <section id="experiencia">
         <div class="wrap">
           <h2><a href="#experiencia">Experiência</a></h2>
-          <p class="lead">Suporte</p>
+          <p class="lead">
+            Mais de 5 anos em suporte técnico, operação de lojas, redes e infraestrutura de TI.
+          </p>
           <div class="jobs">
             <article class="job">
               <div class="when">
@@ -264,20 +572,26 @@
                 >1 ano e 2 meses
               </div>
               <div>
-                <h3>Suporte de Tecnologia</h3>
+                <h3>Assistente / Suporte de Tecnologia</h3>
                 <p class="co">Frosty</p>
                 <ul>
                   <li>
-                    Apoio na implantação de sistemas em lojas, com configuração
-                    e testes de funcionamento.
+                    Atendimento helpdesk a lojas garantindo a continuidade
+                    operacional dos pontos de venda e suporte remoto/presencial.
                   </li>
                   <li>
-                    Diagnóstico e resolução de problemas em Comerzzia, PDVOne,
-                    SAP B1 e GLPI.
+                    Implantação de sistemas em novas lojas e unidades, incluindo
+                    configuração, testes de funcionamento e suporte pós-implantação.
                   </li>
                   <li>
-                    Helpdesk e manutenção de computadores, aplicando raciocínio
-                    analítico à resolução de bugs.
+                    Diagnóstico e resolução de problemas técnicos nos sistemas
+                    Comerzzia, PDVOne, SAP B1 e GLPI, com abertura, priorização
+                    e acompanhamento de chamados.
+                  </li>
+                  <li>
+                    Manutenção preventiva e corretiva em computadores e
+                    equipamentos de loja, aplicando raciocínio analítico na
+                    investigação e resolução de falhas.
                   </li>
                 </ul>
               </div>
@@ -293,8 +607,8 @@
                 <p class="co">Mob Telecom / Giga+</p>
                 <ul>
                   <li>
-                    Suporte técnico e monitoramento da infraestrutura de rede
-                    externa e interna.
+                    Suporte técnico e monitoramento contínuo da infraestrutura de
+                    redes externa e interna da operação.
                   </li>
                 </ul>
               </div>
@@ -310,17 +624,18 @@
                 <p class="co">Linkce</p>
                 <ul>
                   <li>
-                    Suporte e treinamento de colaboradores em instalação e
-                    configuração de equipamentos de rede (Mikrotik, Huawei, ONU,
-                    ONT).
+                    Atendimento a clientes e suporte técnico a colaboradores em
+                    chamados de infraestrutura, sistemas operacionais e softwares.
                   </li>
                   <li>
-                    Atendimento a clientes, com resolução de problemas em
-                    sistemas operacionais e softwares.
+                    Configuração, manutenção e treinamento de colaboradores em
+                    instalação e operação de equipamentos de rede e telecom
+                    (roteadores, Mikrotik, ONU, ONT, Huawei, Intelbras, Vsolution
+                    e Fiberhome).
                   </li>
                   <li>
-                    Uso de sistemas de gestão (Mk Solutions, ANM2000) para
-                    provisionamento e chamados.
+                    Utilização dos sistemas MK Solutions e ANM2000 para
+                    provisionamento de serviços e gestão de chamados.
                   </li>
                 </ul>
               </div>
@@ -333,7 +648,7 @@
         <div class="wrap">
           <h2><a href="#formacao">Formação</a></h2>
           <p class="lead">
-            Faculdade e pós-graduação em desenvolvimento de software.
+            Graduação e pós-graduação voltadas à computação e engenharia de software.
           </p>
           <ul class="list glass">
             <li>
@@ -369,7 +684,7 @@
               <div class="project-links">
                 <a
                   class="btn solid"
-                  href="https://github.com/seu-usuario/projeto-1"
+                  href="https://github.com/yago-cod3"
                   target="_blank"
                   rel="noopener"
                   >Repositório</a
@@ -393,7 +708,7 @@
               <div class="project-links">
                 <a
                   class="btn solid"
-                  href="https://github.com/seu-usuario/projeto-2"
+                  href="https://github.com/yago-cod3"
                   target="_blank"
                   rel="noopener"
                   >Repositório</a
@@ -408,7 +723,11 @@
                 ><span class="tag">API REST</span>
               </div>
               <div class="project-links">
-                <a class="btn solid" href="#" target="_blank" rel="noopener"
+                <a
+                  class="btn solid"
+                  href="https://github.com/yago-cod3"
+                  target="_blank"
+                  rel="noopener"
                   >Repositório</a
                 >
               </div>
@@ -421,7 +740,11 @@
                 ><span class="tag">API REST</span>
               </div>
               <div class="project-links">
-                <a class="btn solid" href="#" target="_blank" rel="noopener"
+                <a
+                  class="btn solid"
+                  href="https://github.com/yago-cod3"
+                  target="_blank"
+                  rel="noopener"
                   >Repositório</a
                 >
               </div>
@@ -434,7 +757,11 @@
                 ><span class="tag">API REST</span>
               </div>
               <div class="project-links">
-                <a class="btn solid" href="#" target="_blank" rel="noopener"
+                <a
+                  class="btn solid"
+                  href="https://github.com/yago-cod3"
+                  target="_blank"
+                  rel="noopener"
                   >Repositório</a
                 >
               </div>
@@ -447,7 +774,11 @@
                 ><span class="tag">API REST</span>
               </div>
               <div class="project-links">
-                <a class="btn solid" href="#" target="_blank" rel="noopener"
+                <a
+                  class="btn solid"
+                  href="https://github.com/yago-cod3"
+                  target="_blank"
+                  rel="noopener"
                   >Repositório</a
                 >
               </div>
@@ -461,13 +792,13 @@
           <div class="glass">
             <h2>Entre em contato comigo</h2>
             <p>
-              Estou sempre estudando e em busca da primeira oportunidade como
-              desenvolvedor.
+              Disponível para oportunidades em desenvolvimento de software,
+              suporte técnico, redes e infraestrutura.
             </p>
             <div class="links">
               <a
                 class="btn solid"
-                href="https://www.linkedin.com/in/yago-41a4641b8/"
+                href="https://www.linkedin.com/in/yagocayo/"
                 target="_blank"
                 rel="noopener"
                 >LinkedIn</a
@@ -488,7 +819,7 @@
     <footer>
       <div class="wrap">
         <span>© <span id="yr">2026</span> Yago Cayo</span
-        ><span>Fortaleza/Maracanaú – CE</span>
+        ><span>Maracanaú / Fortaleza – CE</span>
       </div>
     </footer>
 
