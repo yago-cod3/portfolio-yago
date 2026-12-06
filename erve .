@@ -1,0 +1,30 @@
+[33mcommit af849e7dba5a0b4298be5f4ac16cdced3df78bd1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: yago <yago.cayo31@gmail.com>
+Date:   Sun Dec 6 16:49:53 2026 -0300
+
+    organizando portfolio
+
+ index.html | 517 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m---------------[m
+ script.js  |  75 [32m++++++[m[31m------[m
+ style.css  |  45 [32m+++[m[31m-----[m
+ 3 files changed, 482 insertions(+), 155 deletions(-)
+
+[33mcommit c2a17225ec7bccd924ab0cfe63eb052315376bb4[m
+Author: yago <yago.cayo31@gmail.com>
+Date:   Sat Oct 3 13:36:52 2026 -0300
+
+    concertando links
+
+ index.html | 6 [32m+++[m[31m---[m
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+[33mcommit 66993ee46e1767b50bb1a0bb416bcf953e824e68[m
+Author: yago <yago.cayo31@gmail.com>
+Date:   Sat Oct 3 13:24:08 2026 -0300
+
+    refatorando e organizando codigo identificando secoes e corrigindo erros
+
+ index.html |  461 [32m+++++++++++++++[m[31m-------------------[m
+ script.js  |  627 [32m++++++++++++++++++++++++++++++++++[m[31m------------[m
+ style.css  | 1121 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m-------------[m
+ 3 files changed, 1613 insertions(+), 596 deletions(-)
