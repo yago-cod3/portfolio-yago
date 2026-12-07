@@ -409,7 +409,7 @@
       ["whoami", "Yago Cayo — Software Engineer & Suporte de TI (5+ anos)"],
       ["cat stack.txt", "React · Next.js · React Native · Node.js · TS · Python · Rust · Go"],
       ["cat infra.txt", "Helpdesk N1/N2 · Redes · Mikrotik · Linux · SAP B1 · GLPI · Comerzzia"],
-      ["status", "ADS + Pós em Engenharia de Software · Pajuçara, Maracanaú / Fortaleza – CE"],
+      ["status", "ADS + Pós em Engenharia de Software · Fortaleza – CE"],
     ];
     var out = document.getElementById("out");
     function esc(s) {
